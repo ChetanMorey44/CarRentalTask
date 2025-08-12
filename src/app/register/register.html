@@ -1,0 +1,40 @@
+<!-- <p>register works!</p>
+
+<p>Please enter the following information!</p>
+
+<form  [formGroup]="register" (ngSubmit)="handleSubmit()">
+    <div>
+         <label class="form-controle" for="email">Email</label>
+         <input  class="form-controle" type="email" id="email" placeholder="Please enter your email" formControlName="email">
+    </div>
+    
+   <div>
+        <label class="form-controle" for="name">Name</label>
+        <input class="form-controle" type="text" id="name" placeholder="Please enter your Name" formControlName="name">
+   </div>
+    
+    <label for="password">Password</label>
+    <input type="password" id="password" placeholder="Please enter your password" formControlName="password">
+
+    
+
+    <button type="submit">Register</button>
+
+    
+
+    <a routerLink="/login">Already registered?</a>
+
+</form>
+ -->
+<div class="login-page">
+  <div class="form">
+  
+    <form class="form-controls"   [formGroup]="register" (ngSubmit)="handleSubmit()" class="login-form">
+      <input class="form-controle" type="text" id="name" placeholder="Please enter your Name" formControlName="name">
+      <input  class="form-controle" type="email" id="email" placeholder="Please enter your email" formControlName="email">
+      <input type="password" id="password" placeholder="Please enter your password" formControlName="password">     
+      <button  type="submit">login</button>
+      <p class="message">Not registered? <a routerLink="/login">Already have Account</a></p>
+    </form>
+  </div>
+</div>

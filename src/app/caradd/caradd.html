@@ -1,0 +1,38 @@
+
+
+
+<div class="bg-dark h-100">
+    <div class="container ">  
+  <form [formGroup]="carForm" (ngSubmit)="handleSubmit()" id="contact" action="" method="post">
+    <h3>Car-<span class="text-dark fw-bold">Rental</span></h3>
+    <h4>Add Car </h4>
+    <fieldset>
+      <input placeholder="Car Model" formControlName="model" type="text"  required autofocus>
+    </fieldset>
+    <fieldset>
+      <input placeholder="Brand Name" formControlName="brand" type="text"  required>
+    </fieldset>
+    <fieldset>
+      <input placeholder="Your Phone Number" type="tel"  required>
+    </fieldset>
+    <fieldset>
+      <input formControlName="registrationNumber" placeholder="RegistrationNumber" type="text"  required>
+    </fieldset>
+    <fieldset>
+     
+    <select class="bg-white form-control p-2" formControlName="status">
+         <option value="Available">Available</option>
+         <option value="Rented">Rented</option>
+         <option value="Maintenance">Maintenance</option>
+    </select>
+    </fieldset>
+    <fieldset>
+      <button name="submit" type="submit" id="contact-submit" data-submit="...Sending">Submit</button>
+    </fieldset>
+  </form>
+ 
+  
+</div>
+
+
+</div>

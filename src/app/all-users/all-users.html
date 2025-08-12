@@ -1,0 +1,21 @@
+<p>all-users works!</p>
+
+<div class="p-2">
+      <button routerLink="/register" class="btn-new btn btn-danger rounded-pill fw-bold mx-2">Add Customer</button>
+</div>
+<table class="table table-bordered">
+     <thead>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Password</th>
+        </tr>
+     </thead>
+     <tbody>
+        <tr *ngFor="let user of users" >
+            <td>{{user.name}}</td>
+            <td>{{user.email}}</td>
+            <td>{{user.password}}</td>
+        </tr>
+     </tbody>
+</table>

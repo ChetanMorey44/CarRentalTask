@@ -1,0 +1,42 @@
+
+  <div class="credit-card-form">
+    <h2>PAYMENT PORTAL</h2>
+<img class="Image1" src="https://i.ibb.co/hgJ7z3J/6375aad33dbabc9c424b5713-card-mockup-01.png" alt="6375aad33dbabc9c424b5713-card-mockup-01" border="0">
+  
+    <form [formGroup]="paymentForm" (ngSubmit)="handleSubmit()" >
+      <div class="form-group">
+        <label for="card-number">Booking Id</label>
+        <input type="text" id="card-number" placeholder="Booking Id" formControlName="bookingId">
+        
+      </div>
+      <div class="form-group">
+        <label for="card-holder">Amount</label>
+        <input type="text" id="card-holder"  formControlName="amount" placeholder="Card holder's name">
+
+        <label for="card-holder">Payment Date</label>
+        <input type="text" formControlName="paymentDate" id="card-holder" formControlName="paymentDate" placeholder="DD-MM-YYYY">
+      </div>
+       <div for="card-holder" class="form-group form-column">
+        <label>Payment Status:</label>
+        <select class="bg-white" formControlName="status"> 
+          <option value="Paid">Paid</option>
+          <option value="Pending">Pending</option>
+        </select>
+      </div>
+      <div class="form-row">
+      </div>
+     <div class="row">
+         <div class="col-6">
+          <button  type="submit" class=" mx-2 btn btn-secondary p-3 mt-1  ">PAY NOW </button>
+         </div>
+          </form>
+        
+     </div>
+   
+  </div>
+
+         
+           
+
+
+

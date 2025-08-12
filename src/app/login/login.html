@@ -1,0 +1,33 @@
+
+
+<!-- <form class="form-controls"  [formGroup]="data" (ngSubmit)="handleSubmit()">
+    <div>
+       <label for="email">User Id</label>
+       <input class="form-controls" type="email" id="email"  placeholder="Enter your email"    formControlName="userId" >
+    </div>
+
+    <div>
+       <label for="password">password</label>
+       <input  type="password" id="password" placeholder="Enter your Password"       formControlName="password"  >
+    </div>
+
+    <button class="btn btn-danger mx-2" type="submit">Login</button> 
+    <a class="btn btn-primary" routerLink="/register">Register</a>
+
+</form> -->
+
+<div class="login-page">
+  <div class="form">
+  
+    <form class="form-controls"  [formGroup]="data" (ngSubmit)="handleSubmit()" class="login-form">
+       <input class="form-controls" type="email" id="email"  placeholder="Enter your email"    formControlName="userId" >
+      <input  type="password" id="password" placeholder="Enter your Password"       formControlName="password"  >
+      <button  type="submit">login</button>
+      <p class="message">Not registered? <a routerLink="/register">Create an account</a></p>
+    </form>
+  </div>
+</div>
+
+
+
+
